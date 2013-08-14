@@ -41,12 +41,29 @@ The script then defines the variables `gpfs_size_x` and `gpfs_size_y` as well as
 
 So to configure the left of the both plots use:
 
-`set size gpfs_size_x, gpfs_size_y
-set origin gpfs_origin_x_0, gpfs_origin_y_0`
+```
+set size gpfs_size_x, gpfs_size_y
+set origin gpfs_origin_x_0, gpfs_origin_y_0
+```
 
 and to configure the right of both plots use:
 
-`set size gpfs_size_x, gpfs_size_y
+```
+set size gpfs_size_x, gpfs_size_y
 set origin gpfs_origin_x_0, gpfs_origin_y_1`
+```
 
 ## How to use the generic version of gpfs?
+
+If you want to use more subplots than specified in the fixed files, there is also a generic version working with functions. Therefor use the following code
+
+`call "/path/to/directory/gpfs_sizes_2_1.gp" "/path/to/directory/" 3 4 0.1 0.1 0.1 0.1`
+
+The first integer number is the number of rows, the second number is the number of columns. The following four numbers are again the fraction of the margins.
+
+Then you can use the following variables and functions in your plots:
+```
+set size gpfs_size_x, gpfs_size_y
+set origin gpfs_origin_x(i), gpfs_origin_y(j)`
+```
+where `i` and `j` specify the index of the row and the column of the plot.
