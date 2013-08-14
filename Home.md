@@ -1,0 +1,1 @@
+Welcome to the gnuplot_fixed_size wiki!
