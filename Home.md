@@ -3,7 +3,7 @@ Welcome to the gnuplot_utilities wiki!
 # Why to use gnuplot_utilities?
 
 This repository contains some scripts that can simplify and accelerate some tasks with gnuplot that are important for the daily use with gnuplot:
-* [gp_fixed_sizes](test): Place several plots side-by-side in multiplot mode with full control over size and margins.
+* [gp_fixed_sizes](Fixed sizes (gp_fixes_sizes)): Place several plots side-by-side in multiplot mode with full control over size and margins.
 * Mark the suplots of a multiplot with some letter for easy referencing
 * Extract single values from files and store them in a variable that can be used later on for plotting
 
