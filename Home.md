@@ -1,6 +1,16 @@
-Welcome to the gnuplot_fixed_size wiki!
+Welcome to the gnuplot_utilities wiki!
 
-# Why to use gpfs?
+# Why to use gnuplot_utilities?
+
+This repository contains some scripts that can simplify and accelerate some tasks with gnuplot that are important for the daily use with gnuplot:
+* Place several plots side-by-side in multiplot mode with full control over size and margins.
+* Mark the suplots of a multiplot with some letter for easy referencing
+* Extract single values from files and store them in a variable that can be used later on for plotting
+
+# Installing gnuplot_utilities
+The scripts are just text files. So clone this git-repository into a directory you want or just download the files as a tar.gz or .zip and extract them to a folder of your choice.
+
+# gp_fixed_size
 
 The standard settings of gnuplot are such that the labels of the axis are included in the plot sizes. If one wants to place several plots side by side using a multiplot this leads to difficulties if all the plots should have the same size. 
 
@@ -10,11 +20,7 @@ Setting all margins of the plot to zero using the gnuplot line
 
 can help to set the same size for different plots.
 
-The small scripts of **gpfs** are intended to keep several plots of an article (thesis, publication) at equal sizes.
-
-# How to use gpfs?
-## Installing gpfs
-The scripts of **gpfs** are just text files. So clone this git-repository into a directory you want or just download the files as a tar.gz or .zip and extract them to a folder of your choice.
+The small scripts of **gp_fixed_size** are intended to keep several plots of an article (thesis, publication) at equal sizes.
 
 ## Prerequisites of your plot files
 In order to have the same appearance of your plots in your whole publication use a gnuplot terminal with fixed size:
@@ -25,7 +31,12 @@ Then for each plot of the multiplot the margins should be set to 0:
 
 `set lmargin 0; set rmargin 0; set tmargin 0; set bmargin 0;`
 
+This can also be achieved by using the simple macro defined in the script
+`@gpfs_set_margins`
+
 ## How to use the fixed version of gpfs?
+Note that the fixed versions are not longer contained in gnuplot fixed size. Please refer to the next section. The documentation has still to be fixed
+
 Suppose you want to create a plot with two subplots side-by-side horizontally and with the same size. You have to include the **gpfs**-file `gpfs_sizes_2_1.gp` (where the first number is the number of plots in x-direction and the second number is the number of plots in y-direction) using the `call` command like:
 
 `call "/path/to/directory/gpfs_sizes_2_1.gp" "/path/to/directory/" 0.1 0.1 0.1 0.1`
