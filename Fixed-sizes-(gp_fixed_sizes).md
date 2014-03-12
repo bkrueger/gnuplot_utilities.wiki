@@ -20,36 +20,6 @@ Then for each plot of the multiplot the margins should be set to 0:
 This can also be achieved by using the simple macro defined in the script
 `@gpfs_set_margins`
 
-# How to use the fixed version of gpfs?
-Note that the fixed versions are not longer contained in gnuplot fixed size. Please refer to the next section. The documentation has still to be fixed
-
-Suppose you want to create a plot with two subplots side-by-side horizontally and with the same size. You have to include the **gpfs**-file `gpfs_sizes_2_1.gp` (where the first number is the number of plots in x-direction and the second number is the number of plots in y-direction) using the `call` command like:
-
-`call "/path/to/directory/gpfs_sizes_2_1.gp" "/path/to/directory/" 0.1 0.1 0.1 0.1`
-
-The numbers are the percentage of the margins (with respect to the total size of the drawing) in the following order:
-
-1. Left margin
-2. Right margin
-3. Bottom margin
-4. Top margin
-
-The script then defines the variables `gpfs_size_x` and `gpfs_size_y` as well as `gpfs_origin_x_i` and `gpfs_origin_y_j`. The index `i` is the (zero-based) index of the subplot in x-direction (can be 0 and 1 in our example), the index 'j' is the (zero-based) index of the subplot in y-direction (can only be 0 in our direction).
-
-So to configure the left of the both plots use:
-
-```
-set size gpfs_size_x, gpfs_size_y
-set origin gpfs_origin_x_0, gpfs_origin_y_0
-```
-
-and to configure the right of both plots use:
-
-```
-set size gpfs_size_x, gpfs_size_y
-set origin gpfs_origin_x_0, gpfs_origin_y_1`
-```
-
 # How to use the generic version of gpfs?
 
 If you want to use more subplots than specified in the fixed files, there is also a generic version working with functions. Therefor use the following code
