@@ -11,7 +11,7 @@ The small scripts of **gp_fixed_size** are intended to keep several plots of an 
 # Prerequisites of your plot files
 In order to have the same appearance of your plots in your whole publication use a gnuplot terminal with fixed size:
 
-`set terminal blarz size 15cm,10cm`
+`set terminal blarz size 12cm,9cm`
 
 Then for each plot of the multiplot the margins should be set to 0:
 
