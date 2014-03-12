@@ -40,6 +40,9 @@ If you want to create two equal size plots side-by-side, the call would be e.g.
 ```call "/path/to/directory/gp_fixes_sizes.gp" 12 9 2 1 1.5 1.5 2.0 0.0```
 This would produce a plot with size 12x9 cm with left and right margins of 1.5 cm, a bottom margin of 2.0 cm and no top margin.
 
+There is also a second version that does not take the width and the height of the screen. Here the margins must be given as number between 0.0 and 1.0. The same call as before would be
+```call "/path/to/directory/gp_fixes_sizes.gp" 2 1 0.166 0.166 0.222 0.0``
+
 Then you can use the following variables and functions in your plots:
 ```
 set size gpfs_size_x, gpfs_size_y
