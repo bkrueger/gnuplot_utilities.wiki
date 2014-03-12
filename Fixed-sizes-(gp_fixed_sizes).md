@@ -20,13 +20,25 @@ Then for each plot of the multiplot the margins should be set to 0:
 This can also be achieved by using the simple macro defined in the script
 `@gpfs_set_margins`
 
-# How to use the generic version of gpfs?
+# How to use gp_fixed_sizes?
 
-If you want to use more subplots than specified in the fixed files, there is also a generic version working with functions. Therefor use the following code
+To use gp_fixed_sizes, call the following script before your plot:
 
-`call "/path/to/directory/gpfs_sizes_2_1.gp" "/path/to/directory/" 3 4 0.1 0.1 0.1 0.1`
+```call "/path/to/directory/gp_fixes_sizes.gp" screen_width screen_height plot_number_x plot_number_y margin_left margin_right margin_bottom margin_top```
+Note that each variable must be given as a plane number without its unit.
+The single variables have the following meaning:
+* screen_width: Width of your whole plot in an arbitrary unit (e.g. cm)
+* screen_height: Height of yout whole plot in an arbitrary unit (e.g. cm)
+* plot_number_x: Number of plot columns
+* plot_number_y: Number of plot rows
+* margin_left: Size of the left margin (in units of screen_width)
+* margin_right: Size of the right margin (in units of the screen_width)
+* margin_bottom: Size of the bottom margin (in units of the screen width)
+* margin_top: Size of the top margin (in units of the screen width).
 
-The first integer number is the number of rows, the second number is the number of columns. The following four numbers are again the fraction of the margins.
+If you want to create two equal size plots side-by-side, the call would be e.g.
+```call "/path/to/directory/gp_fixes_sizes.gp" 12 9 2 1 1.5 1.5 2.0 0.0```
+This would produce a plot with size 12x9 cm with left and right margins of 1.5 cm, a bottom margin of 2.0 cm and no top margin.
 
 Then you can use the following variables and functions in your plots:
 ```
