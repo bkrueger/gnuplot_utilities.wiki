@@ -2,11 +2,20 @@ The subplot label module can be used together with the fixed size module and all
 
 # Prerequisites
 
-To be able to use the scipts, use 
+To be able to use the scipts, first call the `gp_fixed_sizes` script, and then the suplot label script with the following command:
 ```
 load "/path/to/your/directory/gnuplot_utilities/gp_subplot_labels.gp"
 ```
 in the preamble of your plot.
+
+To set the background-color of the label (default is black), use:
+```
+gpsl_background_color = "#123456"
+```
+To set the color of the label (default is white), use:
+```
+gpsl_font_color = "#FEDCBA"
+```
 
 # Labels with absolute units
 
