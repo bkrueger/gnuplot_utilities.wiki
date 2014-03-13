@@ -9,3 +9,5 @@ This repository contains some scripts that can simplify and accelerate some task
 
 # Installing gnuplot_utilities
 The scripts are just text files. So clone this git-repository into a directory you want or just download the files as a tar.gz or .zip and extract them to a folder of your choice.
+
+# Some simple tutorial script with comments
