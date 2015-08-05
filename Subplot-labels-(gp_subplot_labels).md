@@ -24,7 +24,7 @@ gpsl_font_color = "#FEDCBA"
 For using subplot labels with fixed units, the script `gp_fixed_sizes.gp` has to be used with units.
 
 To use subplot labels with width and height as well as the margins given in the same units as the plot size (e.g. cm), use one of the following four functions:
-```
+```gnuplot
 subplot_label = gpsl_bottom_left(label, unit_size, unit_margin); eval subplot_label;
 subplot_label = gpsl_bottom_right(label, unit_size, unit_margin); eval subplot_label;
 subplot_label = gpsl_top_left(label, unit_size, unit_margin); eval subplot_label;
@@ -38,7 +38,7 @@ All four functions take the following three parameters:
 # Labels with relative units
 
 The second options is to use subplot labels with screen coordinates. Therefore you can use one of the following functions:
-```
+```gnuplot
 subplot_label = gpsl_bottom_left_screen(label, screen_size_x, screen_size_y, screen_margin_x, screen_margin_y); eval subplot_label;
 subplot_label = gpsl_bottom_right_screen(label, screen_size_x, screen_size_y, screen_margin_x, screen_margin_y); eval subplot_label;
 subplot_label = gpsl_top_left_screen(label, screen_size_x, screen_size_y, screen_margin_x, screen_margin_y); eval subplot_label;
