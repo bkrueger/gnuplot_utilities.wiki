@@ -18,7 +18,7 @@ There are two possibilities to make gnuplot search for the script files in the c
 Here we give an example how to produce the following picture using the terminal epslatex. The plot script and the Makefile can be found in the examples directory.
 ![example plot result](https://raw.githubusercontent.com/bkrueger/gnuplot_utilities/master/examples/example_2_1.png)
 
-```
+```gnuplot
 ###########################################
 # General settings                        #
 # Can be put in a config file to generate #
