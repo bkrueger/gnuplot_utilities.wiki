@@ -1,19 +1,21 @@
-The subplot label module can be used together with the fixed size module and allows to create beautiful looking labels for marking single plots in a multiplot for referencing issues.
+The script **gp_subplot_labels** can be used together with the module [gp_fixed_sizes](https://github.com/bkrueger/gnuplot_utilities/wiki/Fixed-sizes-%28gp_fixed_sizes%29) to create nice labels for single subplot constituting a bigger blot. These labels can be used in the caption for referencing the single plots.
 
 # Prerequisites
 
-To be able to use the scipts, first call the `gp_fixed_sizes` script, and then the suplot label script with the following command:
-```
-load "/path/to/your/directory/gnuplot_utilities/gp_subplot_labels.gp"
+Before loading `gp_subplot_labels.gp`, be sure to have called [gp_fixed_sizes](https://github.com/bkrueger/gnuplot_utilities/wiki/Fixed-sizes-%28gp_fixed_sizes%29) **before**!
+
+The subplot labels can be loaded with the commad
+```gnuplot
+load "gp_subplot_labels.gp"
 ```
 in the preamble of your plot.
 
-To set the background-color of the label (default is black), use:
-```
+After loading the script, you can modify some default settings. To set the background-color of the label (default is black), specify
+```gnuplot
 gpsl_background_color = "#123456"
 ```
-To set the color of the label (default is white), use:
-```
+The color of the labels (default is white) can be specified by
+```gnuplot
 gpsl_font_color = "#FEDCBA"
 ```
 
