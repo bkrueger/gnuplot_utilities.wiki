@@ -22,3 +22,6 @@ For example, the call
 call "gp_read_value.plt" "data.dat" 1 2 4.0; a = gprv_result
 ```
 reads the number in the second column into the variable a, at the row where the first column has the value 4.0.
+
+**Known issues**
+* The filename has to be given as a single string, one cannot use the string concatenation operator directly, because gnuplot interprets `string_1.string_2` as three different parameters `string_1`, `.` and `string_2`. A possible workaround is to define another variables `filename = string_1.string_2` and using the new variable for calling the script
